@@ -1,0 +1,89 @@
+Software Version,2.1.1.177
+Save Path,E:\ESD-Lab\Mess-Projekte\Mohamed Chefai\22_07_22 Antennen TLP Verifikation\Vivaldi_Metal_vs_Metal_25cm\100V\10ns_300ps_pos
+Save Date (ISO),2022-07-22 15:46:33
+Pulse Generator,HPPI TLP-8010C, S/N: 3650770324
+
+Pulse Mode,standard
+Pulse Shape,10ns
+Rise Time,300ps
+Oscilloscope Model,KEYSIGHT TECHNOLOGIES,UXR0334A,MY59120115,11.30.00003
+
+Oscilloscope Ch1 Position,-3
+Oscilloscope Ch1 Deskew,-8.95199e-09
+Oscilloscope Ch2 Position,-1
+Oscilloscope Ch2 Deskew,-8.84396e-09
+Oscilloscope Ch3 Position,-1
+Oscilloscope Ch3 Deskew,-8.85786e-09
+Oscilloscope Ch4 Position,-3
+Oscilloscope Ch4 Deskew,-8.95199e-09
+
+V Channel,3
+I Channel,3
+W3 Channel,1
+W4 Channel,0
+
+V Factor,90
+I Factor,1.8
+W3 Factor,1
+W4 Factor,1
+
+Avg. Interval V Start,-1
+Avg. Interval V Stop,15
+Avg. Interval I Start,-1
+Avg. Interval I Stop,15
+Avg. Interval W3 Start,-1
+Avg. Interval W3 Stop,15
+Avg. Interval W4 Start,-1
+Avg. Interval W4 Stop,15
+
+Shunt Resistance,2200
+Series Resistance,0
+Shunt/Series R Corrected Wfms,1
+2-Ch Kelvin,0
+
+Sourcemeter Model,
+Spot1 Value,0.2V
+Spot2 Value,0.2V
+Spot1 Compliance,0.0001
+Spot2 Compliance,0.0001
+Sourcemeter Settling Time,0.05
+Sourcemeter Integration Time,1
+Spot1 Limit Max,1e-05
+Spot1 Limit Min,0
+Spot2 Limit Max,1e-05
+Spot2 Limit Min,0
+
+Operator,
+Technology,
+Fab,
+Test Chip,
+Lot,
+Wafer,
+Die,
+Module,
+Device Name,
+Device Number,
+Pulse Pin,
+Gnd Pin,
+Bias Pin,
+Number,
+Comments,
+
+
+Index,Pulse [V],DUT [V],DUT [A],W3 [V],W1 [V],W4 [V],Spot1 [V],Spot1 [A],Spot2 [V],Spot2 [A]
+1,100,48.5223,2.09676,0.03668,48.5223,0,0,0,0,0
+2,100,48.2461,2.09946,0.0472373,48.2461,0,0,0,0,0
+3,100,48.3303,2.09152,0.0488547,48.3303,0,0,0,0,0
+4,100,48.2886,2.0949,0.0437512,48.2886,0,0,0,0,0
+5,100,48.7373,2.10331,0.0377846,48.7373,0,0,0,0,0
+6,100,47.6836,2.08718,0.0470528,47.6836,0,0,0,0,0
+7,100,47.8768,2.09474,0.0469442,47.8768,0,0,0,0,0
+8,100,48.9574,2.08624,0.0446663,48.9574,0,0,0,0,0
+9,100,48.6858,2.09998,0.042011,48.6858,0,0,0,0,0
+10,100,50.0667,2.10135,0.0416883,50.0667,0,0,0,0,0
+11,100,48.353,2.11204,0.0541564,48.353,0,0,0,0,0
+12,100,48.0173,2.10127,0.0525802,48.0173,0,0,0,0,0
+13,100,48.2281,2.08471,0.0378035,48.2281,0,0,0,0,0
+14,100,48.7236,2.09664,0.0451326,48.7236,0,0,0,0,0
+15,100,48.625,2.10983,0.0474325,48.625,0,0,0,0,0
+16,100,48.8238,2.09291,0.041179,48.8238,0,0,0,0,0

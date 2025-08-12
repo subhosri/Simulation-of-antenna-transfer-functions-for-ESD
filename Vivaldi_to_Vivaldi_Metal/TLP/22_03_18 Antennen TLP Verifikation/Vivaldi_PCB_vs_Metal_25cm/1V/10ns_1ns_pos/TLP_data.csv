@@ -1,0 +1,95 @@
+Software Version,2.0.1.150
+Save Path,E:\Mess-Projekte\Friedrich\22_03_18 Antennen TLP Verifikation\Vivaldi_PCB_vs_Metal_25cm\1V\10ns_1ns_pos
+Save Date (ISO),2022-03-18 18:19:17
+Pulse Generator,HPPI TLP-8010C, S/N: 3650770324
+
+Pulse Shape,10ns
+Rise Time,1ns
+Oscilloscope Model,KEYSIGHT TECHNOLOGIES,UXR0334A,MY59120115,11.25.00202
+
+Oscilloscope Ch1 Position,-3
+Oscilloscope Ch1 Deskew,-8.95199e-09
+Oscilloscope Ch2 Position,-3
+Oscilloscope Ch2 Deskew,1.36992e-09
+Oscilloscope Ch3 Position,-1
+Oscilloscope Ch3 Deskew,-8.85786e-09
+Oscilloscope Ch4 Position,-3
+Oscilloscope Ch4 Deskew,-8.95199e-09
+
+V Channel,1
+I Channel,1
+W3 Channel,4
+W4 Channel,0
+
+V Factor,180
+I Factor,3.6
+W3 Factor,1
+W4 Factor,1
+
+Avg. Interval V Start,6
+Avg. Interval V Stop,8
+Avg. Interval I Start,6
+Avg. Interval I Stop,8
+Avg. Interval W3 Start,6
+Avg. Interval W3 Stop,8
+Avg. Interval W4 Start,6
+Avg. Interval W4 Stop,8
+
+Shunt Resistance,2200
+Series Resistance,0
+Shunt/Series R Corrected Wfms,1
+2-Ch Kelvin,0
+
+Sourcemeter Model,
+Spot1 Value,0.2V
+Spot2 Value,0.2V
+Spot1 Compliance,0.0001
+Spot2 Compliance,0.0001
+Sourcemeter Settling Time,0.05
+Sourcemeter Integration Time,1
+Spot1 Limit Max,1e-05
+Spot1 Limit Min,0
+Spot2 Limit Max,1e-05
+Spot2 Limit Min,0
+
+Operator,
+Technology,
+Fab,
+Test Chip,
+Lot,
+Wafer,
+Die,
+Module,
+Device Name,
+Device Number,
+Pulse Pin,
+Gnd Pin,
+Bias Pin,
+Comments,
+
+
+Index,Pulse [V],DUT [V],DUT [A],W3 [V],W1 [V],W4 [V],Spot1 [V],Spot1 [A],Spot2 [V],Spot2 [A]
+1,1,0.125797,0.0221507,0.00107622,0.125797,0,0,0,0,0
+2,1,0.0833383,0.0220756,0.00109816,0.0833383,0,0,0,0,0
+3,1,0.147105,0.0220763,0.00185784,0.147105,0,0,0,0,0
+4,1,0.125119,0.0219547,0.000974214,0.125119,0,0,0,0,0
+5,1,0.0951007,0.0227227,0.000957365,0.0951007,0,0,0,0,0
+6,1,0.0603767,0.0219717,0.00151404,0.0603767,0,0,0,0,0
+7,1,0.10469,0.0226822,0.00133676,0.10469,0,0,0,0,0
+8,1,0.13089,0.0218789,0.00154871,0.13089,0,0,0,0,0
+9,1,0.0976131,0.0221362,0.00078491,0.0976131,0,0,0,0,0
+10,1,0.044159,0.0217489,0.00169129,0.044159,0,0,0,0,0
+11,1,0.103464,0.0218016,0.00133627,0.103464,0,0,0,0,0
+12,1,0.093595,0.021901,0.00245354,0.093595,0,0,0,0,0
+13,1,0.0859446,0.0220725,0.00138132,0.0859446,0,0,0,0,0
+14,1,0.102919,0.0220422,0.00151348,0.102919,0,0,0,0,0
+15,1,0.0927967,0.0227518,0.00121456,0.0927967,0,0,0,0,0
+16,1,0.101536,0.0221223,0.00107738,0.101536,0,0,0,0,0
+17,1,0.09112,0.0217204,0.0015891,0.09112,0,0,0,0,0
+18,1,0.107973,0.0219745,0.000991541,0.107973,0,0,0,0,0
+19,1,0.0886136,0.0219008,0.00115376,0.0886136,0,0,0,0,0
+20,1,0.111828,0.0221415,0.0019854,0.111828,0,0,0,0,0
+21,1,0.0644218,0.0226634,0.00180699,0.0644218,0,0,0,0,0
+22,1,0.0977873,0.0221704,0.000925673,0.0977873,0,0,0,0,0
+23,1,0.114463,0.0219867,0.00124836,0.114463,0,0,0,0,0
+24,1,0.0987796,0.0222253,0.00128073,0.0987796,0,0,0,0,0

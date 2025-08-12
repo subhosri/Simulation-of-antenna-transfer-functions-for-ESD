@@ -1,0 +1,51 @@
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with only one device attached (topology corrected): 1
+
+TAHB transient MaxTimeStep was not explicitly set; value defaults
+to  6.250e-11, which gives 2x oversampling of the highest frequency.
+Warning detected by hpeesofsim during TRAN analysis `Tran1'.
+    COMPONENT `SNP8.CMP1':
+       Highest frequency in data is 4e+09 Hz, which is smaller than the maximum source bandwidth 1.6e+10 Hz.
+
+COMPONENT : SNP8.CMP1
+    Characterizing to 4 GHz 
+    Use an adaptive sample spacing of 7.812 MHz.
+
+COMPONENT : PSELECT2.SWITCH1.CMP1
+    Characterizing to 16 GHz 
+    Use an adaptive sample spacing of 2 GHz.
+
+COMPONENT : PSELECT2.SWITCH2.CMP1
+    Characterizing to 16 GHz 
+    Use an adaptive sample spacing of 2 GHz.
+
+COMPONENT : PSELECT1.SWITCH1.CMP1
+    Characterizing to 16 GHz 
+    Use an adaptive sample spacing of 2 GHz.
+
+COMPONENT : PSELECT1.SWITCH2.CMP1
+    Characterizing to 16 GHz 
+    Use an adaptive sample spacing of 2 GHz.
+
+COMPONENT : TL8
+    Characterizing to 16 GHz 
+COMPONENT : TL7
+    Characterizing to 16 GHz 
+COMPONENT : TL3
+    Characterizing to 16 GHz 
+COMPONENT : TL6
+    Characterizing to 16 GHz 
+
+TRAN Tran1[1] <TLP_test_lib:TLP_test:schematic>   time=(0 s->180 ns)
+
+
+Resource usage:
+    User time                 =     5.16 seconds.
+    System time               =     0.05 seconds.
+    Total CPU time            =     5.21 seconds.
+    Simulation stopwatch time =     5.75 seconds.
+    Total stopwatch time      =     6.14 seconds.
+
+    Physical memory used: 68.4 MBytes.
+    Incremental virtual memory (data only) used:  25.5 MBytes.
+

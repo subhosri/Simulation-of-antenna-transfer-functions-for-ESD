@@ -1,0 +1,14 @@
+*
+
+.subckt ESD5V3U2U02LRH P1 P2
+.ends ESD5V3U2U02LRH
+
+.subckt Diode_DC
+.param IDC=1
+
+ISRC1 0 VCA 'IDC*1'
+xX1 0 VCA ESD5V3U2U02LRH
+.ends Diode_DC
+
+
+.end

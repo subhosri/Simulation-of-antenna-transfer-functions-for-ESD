@@ -1,0 +1,31 @@
+Warning detected by hpeesofsim in topology check during circuit set up.
+    Number of nodes with no DC path to ground (topology corrected): 9
+
+TAHB transient MaxTimeStep was not explicitly set; value defaults
+to  6.250e-11, which gives 2x oversampling of the highest frequency.
+
+..Warning detected by hpeesofsim during DC analysis `Tran1'.
+    Matrix is singular (detected at node or branch `C15.i').
+Warning detected by hpeesofsim during DC analysis `Tran1'.
+    Circuit converged after a virtual resistance of 1 TOhms 
+    was added between each node and ground, and a virtual 
+    resistance of 1 pOhms was inserted in each current branch. 
+    Possible causes include floating nodes or missing ground.
+
+
+
+TRAN Tran1[1] <TLP_test_lib:IEC_test:schematic>   time=(0 s->150 ns)
+Warning detected by hpeesofsim during TRAN analysis `Tran1'.
+    Matrix is singular (detected between nodes or branches `VDUT' and `DIODE3.i').
+
+
+Resource usage:
+    User time                 =     0.25 seconds.
+    System time               =     0.04 seconds.
+    Total CPU time            =     0.29 seconds.
+    Simulation stopwatch time =     0.62 seconds.
+    Total stopwatch time      =     0.93 seconds.
+
+    Physical memory used: 59.5 MBytes.
+    Incremental virtual memory (data only) used:  17 MBytes.
+

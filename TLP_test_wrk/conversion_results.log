@@ -1,0 +1,52 @@
+ADS Project to Workspace Conversion Results Log: Mo 4. Mrz 10:18:33 2013
+----------------------------------------------
+
+Project to Workspace Conversion Completed with Warning message(s):
+
+Warning(s) reported: 
+Conversion Error: finding library for instance 'D1' of view 'schematic' in cell 'IEC_test' in lib 'TLP_test_lib' (conversion continues):
+Could not find cell "ESD0P2RF_02LS" in any OA library. Are you including all necessary libraries?
+
+Conversion Error: converting instance 'D1' of type 'ESD0P2RF_02LS' in design 'IEC_test' (conversion continues):
+Failed to find item definition
+
+Conversion Error: converting instance 'D1' of type 'ESD0P2RF_02LS' in design 'IEC_test' (conversion continues):
+There is no cell named "ESD0P2RF_02LS" in library "TLP_test_lib".
+
+Conversion Error: finding library for instance 'Infineon_include' of view 'schematic' in cell 'IEC_test' in lib 'TLP_test_lib' (conversion continues):
+Could not find cell "Infineon_Include" in any OA library. Are you including all necessary libraries?
+
+Conversion Error: converting instance 'Infineon_include' of type 'Infineon_Include' in design 'IEC_test' (conversion continues):
+Failed to find item definition
+
+Conversion Error: converting instance 'Infineon_include' of type 'Infineon_Include' in design 'IEC_test' (conversion continues):
+There is no cell named "Infineon_Include" in library "TLP_test_lib".
+
+Conversion Error: finding library for instance 'D2' of view 'schematic' in cell 'TLP_test' in lib 'TLP_test_lib' (conversion continues):
+Could not find cell "ESD18VU1B_02LS" in any OA library. Are you including all necessary libraries?
+
+Conversion Error: converting instance 'D2' of type 'ESD18VU1B_02LS' in design 'TLP_test' (conversion continues):
+Failed to find item definition
+
+Conversion Error: converting instance 'D2' of type 'ESD18VU1B_02LS' in design 'TLP_test' (conversion continues):
+There is no cell named "ESD18VU1B_02LS" in library "TLP_test_lib".
+
+Conversion Error: finding library for instance 'D1' of view 'schematic' in cell 'TLP_test' in lib 'TLP_test_lib' (conversion continues):
+Could not find cell "ESD3V3U4ULC" in any OA library. Are you including all necessary libraries?
+
+Conversion Error: converting instance 'D1' of type 'ESD3V3U4ULC' in design 'TLP_test' (conversion continues):
+Failed to find item definition
+
+Conversion Error: converting instance 'D1' of type 'ESD3V3U4ULC' in design 'TLP_test' (conversion continues):
+There is no cell named "ESD3V3U4ULC" in library "TLP_test_lib".
+
+Conversion Error: finding library for instance 'Infineon_include' of view 'schematic' in cell 'TLP_test' in lib 'TLP_test_lib' (conversion continues):
+Could not find cell "Infineon_Include" in any OA library. Are you including all necessary libraries?
+
+Conversion Error: converting instance 'Infineon_include' of type 'Infineon_Include' in design 'TLP_test' (conversion continues):
+Failed to find item definition
+
+Conversion Error: converting instance 'Infineon_include' of type 'Infineon_Include' in design 'TLP_test' (conversion continues):
+There is no cell named "Infineon_Include" in library "TLP_test_lib".
+----------------------------------------------
+

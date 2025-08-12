@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      brahemmohame
+HostName                       ISCN5CG22269SR.infineon.com
+ProcessIdentifier              10828
+ProcessCreationTime_UTC        1671183271
+ProcessCreationTime_Readable   Fri Dec 16 10:34:31 2022 W. Europe Standard Time
+AppIdentifier                  OA File System Design Manager
+OSType                         win32
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         Z:\Mess-Projekte\Mohamed Chefai\22_04_08 TLP_test_wrk\TLP_test_wrk\TLP_test_lib\%T%L%P_test\schematic\sch.oa.cdslck
+TimeEditLocked                 Fri Dec 16 10:48:03 2022 W. Europe Standard Time
